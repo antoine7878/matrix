@@ -1,0 +1,25 @@
+mod ex00;
+mod ex01;
+mod ex02;
+mod ex03;
+mod ex04;
+mod ex05;
+mod ex06;
+mod ex07;
+mod ex08;
+mod ex09;
+mod ex10;
+mod ex11;
+mod ex12;
+mod ex13;
+mod ex14;
+mod matrix;
+mod num;
+mod vector;
+
+pub use ex01::*;
+pub use ex02::*;
+pub use ex05::*;
+pub use ex14::*;
+pub use matrix::Matrix;
+pub use vector::Vector;
